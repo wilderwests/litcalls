@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-10T23:44:24.111673+00:00",
-  "total": 120,
+  "last_updated": "2026-12-12T00:09:03.040672+00:00",
+  "total": 125,
   "topics": {
     "fantastic": "The Fantastic / Gothic / Speculative",
     "ecocriticism": "Ecocriticism / Environmental Humanities",
@@ -182,6 +182,21 @@
       "id": "8062b9e88cf2"
     },
     {
+      "title": "GIFCon 2027",
+      "description": "WikiCFP listing. May 12, 2027 - May 14, 2027",
+      "venue": "",
+      "deadline": "Glasgow International Fantasy Conversations 2027: Death in the Fantastic",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204828&amp;copyownerid=196361",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "7b374e043dc9"
+    },
+    {
       "title": "CFP Literature - Wine 2027",
       "description": "WikiCFP listing. Jun 9, 2027 - Jun 11, 2027",
       "venue": "",
@@ -360,21 +375,6 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "e0e1d64fdac4"
-    },
-    {
-      "title": "IEEE CH 2027",
-      "description": "WikiCFP listing. Sep 6, 2027 - Sep 8, 2027",
-      "venue": "",
-      "deadline": "2027 IEEE International Conference on Cyber Humanities",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204810&amp;copyownerid=178221",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "be3d4c6950f6"
     },
     {
       "title": "DIGITAL 2027",
@@ -722,11 +722,11 @@
       "id": "5641b1121c44"
     },
     {
-      "title": "I4CS 2027",
-      "description": "WikiCFP listing. Jun 14, 2027 - Jun 14, 2027",
+      "title": "Springer ICEES 2027",
+      "description": "WikiCFP listing. Mar 19, 2027 - Mar 21, 2027",
       "venue": "",
-      "deadline": "27th International Conference on Innovations for Community Services 2027",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203659&amp;copyownerid=201595",
+      "deadline": "Springer--2027 The 11th International Conference on Energy and Environmental Science (ICEES 2027)",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201233&amp;copyownerid=13881",
       "topics": [
         "general"
       ],
@@ -734,7 +734,67 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "f20d13e50575"
+      "id": "f5284226fb1b"
+    },
+    {
+      "title": "ICEES 2027",
+      "description": "WikiCFP listing. Mar 19, 2027 - Mar 21, 2027",
+      "venue": "",
+      "deadline": "Springer--2027 The 11th International Conference on Energy and Environmental Science (ICEES 2027)",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201234&amp;copyownerid=13881",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "38ef0f58b95a"
+    },
+    {
+      "title": "CLOSER 2027",
+      "description": "WikiCFP listing. Apr 17, 2027 - Apr 19, 2027",
+      "venue": "",
+      "deadline": "17th International Conference on Cloud Computing and Services Science",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201741&amp;copyownerid=19780",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "f4930a04f7ba"
+    },
+    {
+      "title": "CAICE 2027",
+      "description": "WikiCFP listing. Jan 15, 2027 - Jan 17, 2027",
+      "venue": "",
+      "deadline": "2027 6th International Conference on Computer, Artificial Intelligence and Control Engineering",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204641&amp;copyownerid=163220",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "a0ecd8b15666"
+    },
+    {
+      "title": "PAKDD 2027",
+      "description": "WikiCFP listing. Jun 29, 2027 - Jul 2, 2027",
+      "venue": "",
+      "deadline": "31st Pacific-Asia Conference on Knowledge Discovery and Data Mining",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203483&amp;copyownerid=37616",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "919ca10da4e2"
     },
     {
       "title": "Science & Religion Forum 2026",
@@ -840,6 +900,21 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "2f85a9793f4a"
+    },
+    {
+      "title": "HPC+QC 2027",
+      "description": "WikiCFP listing. Jun 28, 2027 - Jun 30, 2027",
+      "venue": "",
+      "deadline": "Call for Contributions at “4th High Performance Computing meets Quantum Computing” (HPC+QC’27)",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191286&amp;copyownerid=196463",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "da498cad63a7"
     },
     {
       "title": "Call for Papers 2026",
@@ -1026,7 +1101,7 @@
       "description": "WikiCFP listing. Jun 1, 2026 - Aug 20, 2026",
       "venue": "",
       "deadline": "Infractions of the Musical Paradigm: Practices, Technologies, and Reconfigurations of the Sonic",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199844&amp;copyownerid=199062",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199843&amp;copyownerid=199062",
       "topics": [
         "general"
       ],
