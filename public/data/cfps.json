@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-13T22:34:40.418296+00:00",
-  "total": 120,
+  "last_updated": "2026-12-15T03:10:21.671575+00:00",
+  "total": 121,
   "topics": {
     "fantastic": "The Fantastic / Gothic / Speculative",
     "ecocriticism": "Ecocriticism / Environmental Humanities",
@@ -392,6 +392,21 @@
       "id": "8dc2e1a2832e"
     },
     {
+      "title": "ICDT 2027",
+      "description": "WikiCFP listing. Apr 18, 2027 - Apr 22, 2027",
+      "venue": "",
+      "deadline": "The Twenty-Second International Conference on Digital Telecommunications",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204118&amp;copyownerid=83510",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "aec490a5bd12"
+    },
+    {
       "title": "PCA, Comm/Digital Culture 2027",
       "description": "WikiCFP listing. Mar 24, 2027 - Mar 27, 2027",
       "venue": "",
@@ -510,21 +525,6 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "75d4e448011c"
-    },
-    {
-      "title": "XAI 2027",
-      "description": "WikiCFP listing. Jul 7, 2027 - Jul 9, 2027",
-      "venue": "",
-      "deadline": "The 5th World Conference on Explainable Artificial Intelligence",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204086&amp;copyownerid=837",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "264b5bc4a7f8"
     },
     {
       "title": "World Quantum Festival 2026",
@@ -722,6 +722,36 @@
       "id": "5641b1121c44"
     },
     {
+      "title": "ADNS 2027",
+      "description": "WikiCFP listing. Mar 19, 2027 - Mar 21, 2027",
+      "venue": "",
+      "deadline": "2027 International Conference on Artificial Intelligence, Data Science, and Network Security",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204872&amp;copyownerid=182680",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "4ad100233b5b"
+    },
+    {
+      "title": "EEIT 2027",
+      "description": "WikiCFP listing. Mar 27, 2027 - Mar 29, 2027",
+      "venue": "",
+      "deadline": "IEEE--2027 The 5th International Conference on Engineering Education and Information Technology (EEIT 2027)",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202760&amp;copyownerid=13881",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "924dcfd09863"
+    },
+    {
       "title": "Science & Religion Forum 2026",
       "description": "WikiCFP listing. Sep 1, 2026 - Sep 30, 2026",
       "venue": "",
@@ -825,21 +855,6 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "2f85a9793f4a"
-    },
-    {
-      "title": "TBIFPSIET 2027",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "Trauma Beyond the Individual: Feminist Perspectives on Structural, Institutional, and Embodied Trauma",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204839&amp;copyownerid=201626",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "d1c716728f43"
     },
     {
       "title": "Call for Papers 2026",
