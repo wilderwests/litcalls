@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-15T03:10:21.671575+00:00",
-  "total": 121,
+  "last_updated": "2026-12-16T02:47:32.585609+00:00",
+  "total": 120,
   "topics": {
     "fantastic": "The Fantastic / Gothic / Speculative",
     "ecocriticism": "Ecocriticism / Environmental Humanities",
@@ -392,21 +392,6 @@
       "id": "8dc2e1a2832e"
     },
     {
-      "title": "ICDT 2027",
-      "description": "WikiCFP listing. Apr 18, 2027 - Apr 22, 2027",
-      "venue": "",
-      "deadline": "The Twenty-Second International Conference on Digital Telecommunications",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204118&amp;copyownerid=83510",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "aec490a5bd12"
-    },
-    {
       "title": "PCA, Comm/Digital Culture 2027",
       "description": "WikiCFP listing. Mar 24, 2027 - Mar 27, 2027",
       "venue": "",
@@ -722,11 +707,11 @@
       "id": "5641b1121c44"
     },
     {
-      "title": "ADNS 2027",
-      "description": "WikiCFP listing. Mar 19, 2027 - Mar 21, 2027",
+      "title": "BDICN 2027",
+      "description": "WikiCFP listing. Jan 15, 2027 - Jan 17, 2027",
       "venue": "",
-      "deadline": "2027 International Conference on Artificial Intelligence, Data Science, and Network Security",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204872&amp;copyownerid=182680",
+      "deadline": "2027 6th International Conference on Big Data, Information and Computer Network",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204663&amp;copyownerid=163220",
       "topics": [
         "general"
       ],
@@ -734,14 +719,14 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "4ad100233b5b"
+      "id": "9537b94606ef"
     },
     {
-      "title": "EEIT 2027",
-      "description": "WikiCFP listing. Mar 27, 2027 - Mar 29, 2027",
+      "title": "ICAPMS 2027",
+      "description": "WikiCFP listing. Feb 19, 2027 - Feb 21, 2027",
       "venue": "",
-      "deadline": "IEEE--2027 The 5th International Conference on Engineering Education and Information Technology (EEIT 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202760&amp;copyownerid=13881",
+      "deadline": "2027 3rd International Conference on Applied Physics and Materials Science",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204915&amp;copyownerid=163220",
       "topics": [
         "general"
       ],
@@ -749,7 +734,7 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "924dcfd09863"
+      "id": "330b8927d7d7"
     },
     {
       "title": "Science & Religion Forum 2026",
