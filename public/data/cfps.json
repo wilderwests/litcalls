@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T13:38:18.527107+00:00",
-  "total": 128,
+  "last_updated": "2026-12-19T12:56:02.492238+00:00",
+  "total": 117,
   "topics": {
     "fantastic": "The Fantastic / Gothic / Speculative",
     "ecocriticism": "Ecocriticism / Environmental Humanities",
@@ -512,36 +512,6 @@
       "id": "75d4e448011c"
     },
     {
-      "title": "WSAI--EI 2027",
-      "description": "WikiCFP listing. Jul 16, 2027 - Jul 18, 2027",
-      "venue": "",
-      "deadline": "2027 8th World Symposium on Artificial Intelligence (WSAI 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204989&amp;copyownerid=13881",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "c5ebbb846ac3"
-    },
-    {
-      "title": "WSAI 2027",
-      "description": "WikiCFP listing. Jul 16, 2027 - Jul 18, 2027",
-      "venue": "",
-      "deadline": "2027 8th World Symposium on Artificial Intelligence (WSAI 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204990&amp;copyownerid=13881",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "cae1ee7b1a01"
-    },
-    {
       "title": "World Quantum Festival 2026",
       "description": "WikiCFP listing. Nov 17, 2026 - Nov 18, 2026",
       "venue": "",
@@ -722,11 +692,11 @@
       "id": "5641b1121c44"
     },
     {
-      "title": "ICSED--EI 2027",
-      "description": "WikiCFP listing. Nov 12, 2027 - Nov 14, 2027",
+      "title": "Science & Religion Forum 2026",
+      "description": "WikiCFP listing. Sep 1, 2026 - Sep 30, 2026",
       "venue": "",
-      "deadline": "2027 9th International Conference on Software Engineering and Development (ICSED 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204986&amp;copyownerid=13881",
+      "deadline": "Foundations in Science and Religion: Boundaries of Theory & Practice",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195158&amp;copyownerid=186400",
       "topics": [
         "general"
       ],
@@ -734,127 +704,7 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "0a95b4e1c5e4"
-    },
-    {
-      "title": "ICIME--EI 2027",
-      "description": "WikiCFP listing. Jul 9, 2027 - Jul 11, 2027",
-      "venue": "",
-      "deadline": "2027 15th International Conference on Information Management and Engineering (ICIME 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204982&amp;copyownerid=13881",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "6051a862095d"
-    },
-    {
-      "title": "ACMLC--EI 2027",
-      "description": "WikiCFP listing. Jul 23, 2027 - Jul 25, 2027",
-      "venue": "",
-      "deadline": "2027 9th Asia Conference on Machine Learning and Computing (ACMLC 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204988&amp;copyownerid=13881",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "9e4788dbcb76"
-    },
-    {
-      "title": "ICISS 2027",
-      "description": "WikiCFP listing. Aug 26, 2027 - Aug 28, 2027",
-      "venue": "",
-      "deadline": "2027 The 10th International Conference on Information Science and Systems (ICISS 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204766&amp;copyownerid=165028",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "227e4c4d816b"
-    },
-    {
-      "title": "ADNS 2027",
-      "description": "WikiCFP listing. Mar 19, 2027 - Mar 21, 2027",
-      "venue": "",
-      "deadline": "2027 International Conference on Artificial Intelligence, Data Science, and Network Security",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204872&amp;copyownerid=165028",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "4ad100233b5b"
-    },
-    {
-      "title": "ICCSIT 2027",
-      "description": "WikiCFP listing. Sep 28, 2027 - Sep 30, 2027",
-      "venue": "",
-      "deadline": "2027 20th International Conference on Computer Science and Information Technology (ICCSIT 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204768&amp;copyownerid=165028",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "e4efb42820c4"
-    },
-    {
-      "title": "ICCSIT--ESCI 2027",
-      "description": "WikiCFP listing. Sep 28, 2027 - Sep 30, 2027",
-      "venue": "",
-      "deadline": "2027 20th International Conference on Computer Science and Information Technology (ICCSIT 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204769&amp;copyownerid=165028",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "7dcc8dcb003d"
-    },
-    {
-      "title": "ICAIIT 2027",
-      "description": "WikiCFP listing. Mar 11, 2027 - Mar 11, 2027",
-      "venue": "",
-      "deadline": "International Conference on Applied Innovations in IT (ICAIIT)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202996&amp;copyownerid=165028",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "44261d576f0a"
-    },
-    {
-      "title": "ICCTA--ESCI 2027",
-      "description": "WikiCFP listing. Jun 2, 2027 - Jun 4, 2027",
-      "venue": "",
-      "deadline": "2027 13th International Conference on Computer Technology Applications (ICCTA 2027)--ESCI",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202637&amp;copyownerid=165028",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "8c7721cf394c"
+      "id": "1069dd2e2dee"
     },
     {
       "title": "Cancer Science 2026",
@@ -870,21 +720,6 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "36b65474f9c7"
-    },
-    {
-      "title": "Science & Religion Forum 2026",
-      "description": "WikiCFP listing. Sep 1, 2026 - Sep 30, 2026",
-      "venue": "",
-      "deadline": "Foundations in Science and Religion: Boundaries of Theory & Practice",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195158&amp;copyownerid=186400",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "1069dd2e2dee"
     },
     {
       "title": "Poultry Science 2026",
