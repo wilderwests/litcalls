@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T16:37:23.095809+00:00",
-  "total": 148,
+  "last_updated": "2026-12-22T14:47:05.628111+00:00",
+  "total": 128,
   "topics": {
     "fantastic": "The Fantastic / Gothic / Speculative",
     "ecocriticism": "Ecocriticism / Environmental Humanities",
@@ -105,21 +105,6 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "ccc434ad2a17"
-    },
-    {
-      "title": "IJMVSC 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "The International Journal of Managing Value and Supply Chains",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194196&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "66b825cf716b"
     },
     {
       "title": "2026 SNUAC Conference on Asian Studies 2026",
@@ -377,36 +362,6 @@
       "id": "e0e1d64fdac4"
     },
     {
-      "title": "IJIST 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal of Information Sciences and Techniques",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194649&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "da4844390edd"
-    },
-    {
-      "title": "HWESM 2027",
-      "description": "WikiCFP listing. Feb 26, 2027 - Feb 28, 2027",
-      "venue": "",
-      "deadline": "2027 6th International Conference on Humanities, Wisdom Education and Service Management",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205012&amp;copyownerid=182680",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "58d71d84d10e"
-    },
-    {
       "title": "DIGITAL 2027",
       "description": "WikiCFP listing. Jul 4, 2027 - Jul 8, 2027",
       "venue": "",
@@ -420,6 +375,21 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "7886dc6acbcb"
+    },
+    {
+      "title": "SSHA 2027",
+      "description": "WikiCFP listing. Jan 22, 2027 - Jan 24, 2027",
+      "venue": "",
+      "deadline": "2027 6th International Conference on Social Sciences and Humanities and Arts",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204664&amp;copyownerid=163220",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "26023d3fb507"
     },
     {
       "title": "Cyberfare State and Digital Governance 2026",
@@ -437,11 +407,11 @@
       "id": "8dc2e1a2832e"
     },
     {
-      "title": "BDEDM 2027",
+      "title": "ICDIR 2027",
       "description": "WikiCFP listing. Jan 22, 2027 - Jan 24, 2027",
       "venue": "",
-      "deadline": "2027 6th International Conference on Big Data Economy and Digital Management",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204750&amp;copyownerid=163220",
+      "deadline": "2027 3rd International Conference on Digital Society, Information Science and Risk Management",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204732&amp;copyownerid=163220",
       "topics": [
         "general"
       ],
@@ -449,7 +419,22 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "1af29b897be8"
+      "id": "a4eee71b1fec"
+    },
+    {
+      "title": "EDSS 2027",
+      "description": "WikiCFP listing. Jan 15, 2027 - Jan 17, 2027",
+      "venue": "",
+      "deadline": "2027 4th International Conference on Educational Development and Social Sciences",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204640&amp;copyownerid=163220",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "fd7e37827f83"
     },
     {
       "title": "PCA, Comm/Digital Culture 2027",
@@ -465,21 +450,6 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "506c6751cca9"
-    },
-    {
-      "title": "IJNGN 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "15th International Conference on Digital Image Processing and Vision",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191992&amp;copyownerid=46167",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "b997bb80c148"
     },
     {
       "title": "Post-digital Democracies 2026",
@@ -722,36 +692,6 @@
       "id": "d16c8bf7a1bb"
     },
     {
-      "title": "IJGTT 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal of Game Theory and Technology",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199977&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "4039249cfd30"
-    },
-    {
-      "title": "IJCCMS 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal of Chaos, Control, Modelling and Simulation",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=193037&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "d7ccf4facf4d"
-    },
-    {
       "title": "french",
       "description": "WikiCFP listing. When",
       "venue": "",
@@ -812,11 +752,11 @@
       "id": "5641b1121c44"
     },
     {
-      "title": "ICGDA 2027",
-      "description": "WikiCFP listing. Apr 5, 2027 - Apr 7, 2027",
+      "title": "LCSAI 2026",
+      "description": "WikiCFP listing. N/A",
       "venue": "",
-      "deadline": "Springer--2027 10th International Conference on Geoinformatics and Data Analysis (ICGDA 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200262&amp;copyownerid=13881",
+      "deadline": "Lyra Computer Science and Artificial Intelligence",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204090&amp;copyownerid=200885",
       "topics": [
         "general"
       ],
@@ -824,14 +764,14 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "8684c62164fd"
+      "id": "d6b23e050176"
     },
     {
-      "title": "ICMFM 2027",
-      "description": "WikiCFP listing. Mar 1, 2027 - Mar 4, 2027",
+      "title": "CFP--MSME 2027",
+      "description": "WikiCFP listing. Apr 22, 2027 - Apr 24, 2027",
       "venue": "",
-      "deadline": "Springer--2027 6th International Conference on Materials Engineering and Functional Materials (ICMFM 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195426&amp;copyownerid=13881",
+      "deadline": "2027 8th International Conference on Materials Science and Manufacturing Engineering (MSME 2027)",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202513&amp;copyownerid=96880",
       "topics": [
         "general"
       ],
@@ -839,14 +779,14 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "416a781eb457"
+      "id": "e9e7f99b07db"
     },
     {
-      "title": "ICMEM 2027",
-      "description": "WikiCFP listing. Mar 28, 2027 - Mar 31, 2027",
+      "title": "MSME--CFP 2027",
+      "description": "WikiCFP listing. Apr 22, 2027 - Apr 24, 2027",
       "venue": "",
-      "deadline": "2027 11th International Conference on Material Engineering and Manufacturing (ICMEM 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195279&amp;copyownerid=13881",
+      "deadline": "2027 8th International Conference on Materials Science and Manufacturing Engineering (MSME 2027)",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202514&amp;copyownerid=96880",
       "topics": [
         "general"
       ],
@@ -854,14 +794,44 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "fc8f4d1a185c"
+      "id": "cae856386873"
     },
     {
-      "title": "IEEE ICEIT 2027",
+      "title": "ICPST 2027",
+      "description": "WikiCFP listing. May 14, 2027 - May 17, 2027",
+      "venue": "",
+      "deadline": "2027 IEEE 5th International Conference on Power Science and Technology (ICPST 2027)",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203228&amp;copyownerid=13881",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "b3ed75add854"
+    },
+    {
+      "title": "IEEE ICPST 2027",
+      "description": "WikiCFP listing. May 14, 2027 - May 17, 2027",
+      "venue": "",
+      "deadline": "2027 IEEE 5th International Conference on Power Science and Technology (ICPST 2027)",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203229&amp;copyownerid=13881",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "4ff62b7aef44"
+    },
+    {
+      "title": "Springer ICMMT 2027",
       "description": "WikiCFP listing. Mar 26, 2027 - Mar 28, 2027",
       "venue": "",
-      "deadline": "IEEE--2027 the 16th International Conference on Educational and Information Technology (ICEIT 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194997&amp;copyownerid=13881",
+      "deadline": "Springer--2027 18th International Conference on Materials and Manufacturing Technologies (ICMMT 2027)",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200256&amp;copyownerid=13881",
       "topics": [
         "general"
       ],
@@ -869,14 +839,14 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "636de07272e7"
+      "id": "a80d77a55767"
     },
     {
-      "title": "ACM ICIIT 2027",
-      "description": "WikiCFP listing. Mar 4, 2027 - Mar 7, 2027",
+      "title": "ISBDAS 2027",
+      "description": "WikiCFP listing. Mar 12, 2027 - Mar 14, 2027",
       "venue": "",
-      "deadline": "ACM--2027 12th International Conference on Intelligent Information Technology (ICIIT 2027)--ESCI",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199681&amp;copyownerid=13881",
+      "deadline": "2027 10th International Symposium on Big Data and Applied Statistics",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205034&amp;copyownerid=182680",
       "topics": [
         "general"
       ],
@@ -884,292 +854,7 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "cd736ea032d1"
-    },
-    {
-      "title": "IJCSEA 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal of Computer Science, Engineering and Applications",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191359&amp;copyownerid=46167",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "ddcd579f9035"
-    },
-    {
-      "title": "IJCSES 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal of Computer Science and Engineering Survey",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194798&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "300e0be66c01"
-    },
-    {
-      "title": "IJFCST 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal in Foundations of Computer Science & Technology",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191584&amp;copyownerid=46167",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "73bf150d56e0"
-    },
-    {
-      "title": "IJCSA 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal on Computational Science & Applications",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202605&amp;copyownerid=33993",
-      "topics": [
-        "digital"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "800561f38636"
-    },
-    {
-      "title": "CSML 2027",
-      "description": "WikiCFP listing. Jan 23, 2027 - Jan 24, 2027",
-      "venue": "",
-      "deadline": "5th International Conference on Computer Science and Machine Learning",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191585&amp;copyownerid=46167",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "7cf2c1f3becb"
-    },
-    {
-      "title": "IJCSIT 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal of Computer Science and Information Technology - H-index 60",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192075&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "e7e5d46785ea"
-    },
-    {
-      "title": "IJCSEIT 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal of Computer Science, Engineering and Information Technology",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203478&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "d5ca73a63318"
-    },
-    {
-      "title": "IJMA 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal of Multimedia & Its Applications -- ERA Indexed, H index - 24",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200174&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "876f296ba9c0"
-    },
-    {
-      "title": "IJCCSA 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal on Cloud Computing: Services and Architecture",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195330&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "b4a49383d1c4"
-    },
-    {
-      "title": "IJCSITY 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal of Computational Science and Information Technology",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191647&amp;copyownerid=46167",
-      "topics": [
-        "digital"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "824a5fc38b30"
-    },
-    {
-      "title": "IJWMN 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal of Wireless & Mobile Networks -- ERA Indexed, H index 37",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194593&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "797156f184bf"
-    },
-    {
-      "title": "IJAIT 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal of Advanced Information Technology",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192885&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "dcd8e4318d17"
-    },
-    {
-      "title": "IJSEA 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal of Software Engineering & Applications - ERA Indexed, H Index 36",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194120&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "047a5d983508"
-    },
-    {
-      "title": "BIOEN 2027",
-      "description": "WikiCFP listing. Mar 30, 2027 - Mar 31, 2027",
-      "venue": "",
-      "deadline": "10th International Conference on Biomedical Engineering and Science",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203625&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "3d3303917d64"
-    },
-    {
-      "title": "IJAIA 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal of Artificial Intelligence & Applications - H Index - 41",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191849&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "f4c415fa2073"
-    },
-    {
-      "title": "MLAIJ 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "Machine Learning and Applications: An International Journal",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199941&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "7ab9414fec66"
-    },
-    {
-      "title": "CCITT 2027",
-      "description": "WikiCFP listing. Mar 30, 2027 - Mar 31, 2027",
-      "venue": "",
-      "deadline": "6th International Conference on Computing and Information Technology Trends",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195488&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "6ac9d4f80d71"
-    },
-    {
-      "title": "IJMNCT 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal of Mobile Network Communications & Telematics",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192934&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "42d064f7669c"
-    },
-    {
-      "title": "IJDKP 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal of Data Mining & Knowledge Management Process",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199584&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "4d1bccac37c6"
+      "id": "b5fa8b59153b"
     },
     {
       "title": "Cancer Science 2026",
@@ -1188,10 +873,10 @@
     },
     {
       "title": "Science & Religion Forum 2026",
-      "description": "WikiCFP listing. Nov 19, 2026 - Nov 20, 2026",
+      "description": "WikiCFP listing. Sep 1, 2026 - Sep 30, 2026",
       "venue": "",
-      "deadline": "Data, Laws & Evidence: Philosophy of Science in Dialogue with religious Thought",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195157&amp;copyownerid=186400",
+      "deadline": "Foundations in Science and Religion: Boundaries of Theory & Practice",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195158&amp;copyownerid=186400",
       "topics": [
         "general"
       ],
@@ -1215,6 +900,21 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "b265f871bb94"
+    },
+    {
+      "title": "Research Handbook on Decision Science 2026",
+      "description": "WikiCFP listing. Aug 31, 2025 - Aug 31, 2026",
+      "venue": "",
+      "deadline": "Call for Book Chapters: Research Handbook on Decision Science",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=189673&amp;copyownerid=40942",
+      "topics": [
+        "general"
+      ],
+      "pubType": "chapter",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "99aea99743fe"
     },
     {
       "title": "call",
