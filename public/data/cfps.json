@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T14:38:32.507701+00:00",
-  "total": 132,
+  "last_updated": "2026-12-24T14:38:03.317218+00:00",
+  "total": 114,
   "topics": {
     "fantastic": "The Fantastic / Gothic / Speculative",
     "ecocriticism": "Ecocriticism / Environmental Humanities",
@@ -392,11 +392,11 @@
       "id": "8dc2e1a2832e"
     },
     {
-      "title": "DFC Americas 2027",
-      "description": "WikiCFP listing. Jul 20, 2027 - Jul 23, 2027",
+      "title": "ICSSD 2027",
+      "description": "WikiCFP listing. Mar 19, 2027 - Mar 21, 2027",
       "venue": "",
-      "deadline": "Digital Forensics Conference Americas 2027",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205042&amp;copyownerid=196665",
+      "deadline": "2027 2nd International Conference on Smart Manufacturing, Structural Health Monitoring and Digital Twin",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205070&amp;copyownerid=182680",
       "topics": [
         "general"
       ],
@@ -404,7 +404,7 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "e3c68ba522bd"
+      "id": "8b1508002f8f"
     },
     {
       "title": "PCA, Comm/Digital Culture 2027",
@@ -527,11 +527,11 @@
       "id": "75d4e448011c"
     },
     {
-      "title": "IEEE WSCE 2027",
-      "description": "WikiCFP listing. Jul 29, 2027 - Jul 31, 2027",
+      "title": "EIHRT 2027",
+      "description": "WikiCFP listing. Nov 12, 2027 - Nov 14, 2027",
       "venue": "",
-      "deadline": "IEEE--2027 10th World Symposium on Communication Engineering (WSCE 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205055&amp;copyownerid=13881",
+      "deadline": "2027 International Conference on Embodied Intelligence and Humanoid Robot Technology",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203353&amp;copyownerid=143550",
       "topics": [
         "general"
       ],
@@ -539,52 +539,7 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "b587a2f84bb2"
-    },
-    {
-      "title": "WSCE 2027",
-      "description": "WikiCFP listing. Jul 29, 2027 - Jul 31, 2027",
-      "venue": "",
-      "deadline": "IEEE--2027 10th World Symposium on Communication Engineering (WSCE 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205056&amp;copyownerid=13881",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "9e5c1ea078fa"
-    },
-    {
-      "title": "WSAI--EI 2027",
-      "description": "WikiCFP listing. Jul 16, 2027 - Jul 18, 2027",
-      "venue": "",
-      "deadline": "2027 8th World Symposium on Artificial Intelligence (WSAI 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204989&amp;copyownerid=13881",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "c5ebbb846ac3"
-    },
-    {
-      "title": "WSAI 2027",
-      "description": "WikiCFP listing. Jul 16, 2027 - Jul 18, 2027",
-      "venue": "",
-      "deadline": "2027 8th World Symposium on Artificial Intelligence (WSAI 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204990&amp;copyownerid=13881",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "cae1ee7b1a01"
+      "id": "8c57ebe86f93"
     },
     {
       "title": "World Quantum Festival 2026",
@@ -767,11 +722,11 @@
       "id": "5641b1121c44"
     },
     {
-      "title": "CTIS 2027",
-      "description": "WikiCFP listing. May 18, 2027 - May 20, 2027",
+      "title": "AEMSS 2027",
+      "description": "WikiCFP listing. Mar 12, 2027 - Mar 14, 2027",
       "venue": "",
-      "deadline": "The 5th International Conference on Computer Technology and Information Science (CTIS 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204941&amp;copyownerid=180543",
+      "deadline": "2027 4th International Conference on Applied Economics, Management Science and Social Development",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205068&amp;copyownerid=182680",
       "topics": [
         "general"
       ],
@@ -779,157 +734,7 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "41b9d7eac12a"
-    },
-    {
-      "title": "COMIT 2027",
-      "description": "WikiCFP listing. Apr 24, 2027 - Apr 25, 2027",
-      "venue": "",
-      "deadline": "11th International Conference on Computer Science, Information Technology and Artificial Intelligence",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195009&amp;copyownerid=46167",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "3e14b937d511"
-    },
-    {
-      "title": "ICSED--EI 2027",
-      "description": "WikiCFP listing. Nov 12, 2027 - Nov 14, 2027",
-      "venue": "",
-      "deadline": "2027 9th International Conference on Software Engineering and Development (ICSED 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204986&amp;copyownerid=13881",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "0a95b4e1c5e4"
-    },
-    {
-      "title": "ICCIS 2027",
-      "description": "WikiCFP listing. Sep 24, 2027 - Sep 26, 2027",
-      "venue": "",
-      "deadline": "2027 11th International Conference on Communication and Information Systems (ICCIS 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205050&amp;copyownerid=13881",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "64a8fe8f9a75"
-    },
-    {
-      "title": "ICIME--EI 2027",
-      "description": "WikiCFP listing. Jul 9, 2027 - Jul 11, 2027",
-      "venue": "",
-      "deadline": "2027 15th International Conference on Information Management and Engineering (ICIME 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204982&amp;copyownerid=13881",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "6051a862095d"
-    },
-    {
-      "title": "ACMLC--EI 2027",
-      "description": "WikiCFP listing. Jul 23, 2027 - Jul 25, 2027",
-      "venue": "",
-      "deadline": "2027 9th Asia Conference on Machine Learning and Computing (ACMLC 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204988&amp;copyownerid=13881",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "9e4788dbcb76"
-    },
-    {
-      "title": "COIT 2027",
-      "description": "WikiCFP listing. Apr 17, 2027 - Apr 18, 2027",
-      "venue": "",
-      "deadline": "7th International Conference on Computing and Information Technology",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191479&amp;copyownerid=46167",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "941943fc9a00"
-    },
-    {
-      "title": "DBDM 2027",
-      "description": "WikiCFP listing. Feb 17, 2027 - Feb 18, 2027",
-      "venue": "",
-      "deadline": "15th International Conference on Database and Data Mining",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194215&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "ba1aad87ab09"
-    },
-    {
-      "title": "IOTBS 2027",
-      "description": "WikiCFP listing. Apr 17, 2027 - Apr 17, 2027",
-      "venue": "",
-      "deadline": "7th International Conference on IoT, Big Data and Security",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191553&amp;copyownerid=46167",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "a2824fe1c793"
-    },
-    {
-      "title": "MultiDems 2027",
-      "description": "WikiCFP listing. Mar 9, 2027 - Mar 14, 2027",
-      "venue": "",
-      "deadline": "The 1st Multidisciplinary Workshop on NLP for Democracies",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203732&amp;copyownerid=320",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "68e23296e3de"
-    },
-    {
-      "title": "Cancer Science 2026",
-      "description": "WikiCFP listing. Nov 23, 2026 - Nov 24, 2026",
-      "venue": "",
-      "deadline": "8th World Congress on Cancer Research and Oncology",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192990&amp;copyownerid=197694",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "36b65474f9c7"
+      "id": "9d3946fe647b"
     },
     {
       "title": "Science & Religion Forum 2026",
@@ -945,6 +750,21 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "1069dd2e2dee"
+    },
+    {
+      "title": "Cancer Science 2026",
+      "description": "WikiCFP listing. Nov 23, 2026 - Nov 24, 2026",
+      "venue": "",
+      "deadline": "8th World Congress on Cancer Research and Oncology",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192990&amp;copyownerid=197694",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "36b65474f9c7"
     },
     {
       "title": "Poultry Science 2026",
@@ -1905,96 +1725,6 @@
       "impactTier": "unknown",
       "impactQuartile": "Edited volume",
       "id": "41f7be0e9100"
-    },
-    {
-      "title": "Find a journal",
-      "description": "From Palgrave Studies in Animals and Literature.",
-      "venue": "Palgrave Studies in Animals and Literature",
-      "deadline": null,
-      "url": "https://link.springer.com/journals/",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "Palgrave Studies in Animals and Literature",
-      "impactTier": "unknown",
-      "impactQuartile": "Edited volume",
-      "id": "313ebb3e3d48"
-    },
-    {
-      "title": "Track your research",
-      "description": "From Palgrave Studies in Animals and Literature.",
-      "venue": "Palgrave Studies in Animals and Literature",
-      "deadline": null,
-      "url": "https://link.springernature.com/home/",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "Palgrave Studies in Animals and Literature",
-      "impactTier": "unknown",
-      "impactQuartile": "Edited volume",
-      "id": "feaf78931066"
-    },
-    {
-      "title": "Palgrave Philosophy Today",
-      "description": "From Palgrave Studies in Animals and Literature.",
-      "venue": "Palgrave Studies in Animals and Literature",
-      "deadline": null,
-      "url": "",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "Palgrave Studies in Animals and Literature",
-      "impactTier": "unknown",
-      "impactQuartile": "Edited volume",
-      "id": "e1156fa80181"
-    },
-    {
-      "title": "Philosophy of Action",
-      "description": "From Palgrave Studies in Animals and Literature.",
-      "venue": "Palgrave Studies in Animals and Literature",
-      "deadline": null,
-      "url": "",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "Palgrave Studies in Animals and Literature",
-      "impactTier": "unknown",
-      "impactQuartile": "Edited volume",
-      "id": "2a0879f6326c"
-    },
-    {
-      "title": "Philosophy of Education",
-      "description": "From Palgrave Studies in Animals and Literature.",
-      "venue": "Palgrave Studies in Animals and Literature",
-      "deadline": null,
-      "url": "",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "Palgrave Studies in Animals and Literature",
-      "impactTier": "unknown",
-      "impactQuartile": "Edited volume",
-      "id": "774690f45f5e"
-    },
-    {
-      "title": "Introduction to the Ethics of Emerging Technologies",
-      "description": "From Palgrave Studies in Animals and Literature.",
-      "venue": "Palgrave Studies in Animals and Literature",
-      "deadline": null,
-      "url": "",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "Palgrave Studies in Animals and Literature",
-      "impactTier": "unknown",
-      "impactQuartile": "Edited volume",
-      "id": "5a5ef1dbb504"
     }
   ]
 }
