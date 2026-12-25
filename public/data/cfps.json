@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-24T14:38:03.317218+00:00",
-  "total": 114,
+  "last_updated": "2026-12-25T14:30:28.375864+00:00",
+  "total": 113,
   "topics": {
     "fantastic": "The Fantastic / Gothic / Speculative",
     "ecocriticism": "Ecocriticism / Environmental Humanities",
@@ -392,21 +392,6 @@
       "id": "8dc2e1a2832e"
     },
     {
-      "title": "ICSSD 2027",
-      "description": "WikiCFP listing. Mar 19, 2027 - Mar 21, 2027",
-      "venue": "",
-      "deadline": "2027 2nd International Conference on Smart Manufacturing, Structural Health Monitoring and Digital Twin",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205070&amp;copyownerid=182680",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "8b1508002f8f"
-    },
-    {
       "title": "PCA, Comm/Digital Culture 2027",
       "description": "WikiCFP listing. Mar 24, 2027 - Mar 27, 2027",
       "venue": "",
@@ -525,21 +510,6 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "75d4e448011c"
-    },
-    {
-      "title": "EIHRT 2027",
-      "description": "WikiCFP listing. Nov 12, 2027 - Nov 14, 2027",
-      "venue": "",
-      "deadline": "2027 International Conference on Embodied Intelligence and Humanoid Robot Technology",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203353&amp;copyownerid=143550",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "8c57ebe86f93"
     },
     {
       "title": "World Quantum Festival 2026",
@@ -662,6 +632,21 @@
       "id": "4366d36c301d"
     },
     {
+      "title": "ISCAI 2027",
+      "description": "WikiCFP listing. Nov 5, 2026 - Nov 7, 2026",
+      "venue": "",
+      "deadline": "2027 6th International Symposium on Computing and Artificial Intelligence",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=180778&amp;copyownerid=143550",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "5bcdb8b8eae8"
+    },
+    {
       "title": "french",
       "description": "WikiCFP listing. When",
       "venue": "",
@@ -722,11 +707,11 @@
       "id": "5641b1121c44"
     },
     {
-      "title": "AEMSS 2027",
-      "description": "WikiCFP listing. Mar 12, 2027 - Mar 14, 2027",
+      "title": "ISCSIC 2027",
+      "description": "WikiCFP listing. Sep 17, 2027 - Sep 19, 2027",
       "venue": "",
-      "deadline": "2027 4th International Conference on Applied Economics, Management Science and Social Development",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205068&amp;copyownerid=182680",
+      "deadline": "2027 11th International Symposium on Computer Science and Intelligent Control (ISCSIC 2027)",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=95893&amp;copyownerid=93140",
       "topics": [
         "general"
       ],
@@ -734,7 +719,7 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "9d3946fe647b"
+      "id": "895a0c9fa1ce"
     },
     {
       "title": "Science & Religion Forum 2026",
