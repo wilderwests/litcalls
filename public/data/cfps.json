@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T14:30:28.375864+00:00",
-  "total": 113,
+  "last_updated": "2026-12-26T13:57:08.740231+00:00",
+  "total": 116,
   "topics": {
     "fantastic": "The Fantastic / Gothic / Speculative",
     "ecocriticism": "Ecocriticism / Environmental Humanities",
@@ -287,6 +287,21 @@
       "id": "723a99d8c2d2"
     },
     {
+      "title": "Comparative perspectives on student mobi 2027",
+      "description": "WikiCFP listing. Feb 11, 2027 - Feb 12, 2027",
+      "venue": "",
+      "deadline": "Protest, participate, democratise: Comparative perspectives on student mobilisations, from the 1960s to the 2020s",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205065&amp;copyownerid=201744",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "e657b0a47e31"
+    },
+    {
       "title": "hispanic",
       "description": "WikiCFP listing. When",
       "venue": "",
@@ -450,6 +465,21 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "50495f45c525"
+    },
+    {
+      "title": "Asiasim 2026",
+      "description": "WikiCFP listing. Oct 29, 2026 - Oct 31, 2026",
+      "venue": "",
+      "deadline": "Asia Simulation Conference",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192646&amp;copyownerid=4772",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "a5aa9a64ea4b"
     },
     {
       "title": "gender",
@@ -632,21 +662,6 @@
       "id": "4366d36c301d"
     },
     {
-      "title": "ISCAI 2027",
-      "description": "WikiCFP listing. Nov 5, 2026 - Nov 7, 2026",
-      "venue": "",
-      "deadline": "2027 6th International Symposium on Computing and Artificial Intelligence",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=180778&amp;copyownerid=143550",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "5bcdb8b8eae8"
-    },
-    {
       "title": "french",
       "description": "WikiCFP listing. When",
       "venue": "",
@@ -707,19 +722,19 @@
       "id": "5641b1121c44"
     },
     {
-      "title": "ISCSIC 2027",
-      "description": "WikiCFP listing. Sep 17, 2027 - Sep 19, 2027",
+      "title": "IJDKP 2026",
+      "description": "WikiCFP listing. N/A",
       "venue": "",
-      "deadline": "2027 11th International Symposium on Computer Science and Intelligent Control (ISCSIC 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=95893&amp;copyownerid=93140",
+      "deadline": "International Journal of Data Mining & Knowledge Management Process",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199584&amp;copyownerid=33993",
       "topics": [
         "general"
       ],
-      "pubType": "unknown",
+      "pubType": "journal",
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "895a0c9fa1ce"
+      "id": "4d1bccac37c6"
     },
     {
       "title": "Science & Religion Forum 2026",
@@ -750,6 +765,36 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "36b65474f9c7"
+    },
+    {
+      "title": "SIGCSE 2027",
+      "description": "WikiCFP listing. Feb 17, 2027 - Feb 20, 2027",
+      "venue": "",
+      "deadline": "58th ACM Technical Symposium on Computer Science Education",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201332&amp;copyownerid=4772",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "17b0f2057770"
+    },
+    {
+      "title": "HICSS 2027",
+      "description": "WikiCFP listing. Jan 5, 2027 - Jan 8, 2027",
+      "venue": "",
+      "deadline": "Hawaii International Conference on System Sciences",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192918&amp;copyownerid=4772",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "1ae26a2b6ca2"
     },
     {
       "title": "Poultry Science 2026",
