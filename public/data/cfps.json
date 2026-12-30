@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T15:36:28.795655+00:00",
-  "total": 116,
+  "last_updated": "2026-12-30T14:52:15.208488+00:00",
+  "total": 123,
   "topics": {
     "fantastic": "The Fantastic / Gothic / Speculative",
     "ecocriticism": "Ecocriticism / Environmental Humanities",
@@ -527,6 +527,21 @@
       "id": "75d4e448011c"
     },
     {
+      "title": "WALC 2027",
+      "description": "WikiCFP listing. Sep 20, 2027 - Sep 22, 2027",
+      "venue": "",
+      "deadline": "2nd Edition of World Aging & Longevity Conference",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205137&amp;copyownerid=197335",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "eb857bae473d"
+    },
+    {
       "title": "World Quantum Festival 2026",
       "description": "WikiCFP listing. Nov 17, 2026 - Nov 18, 2026",
       "venue": "",
@@ -707,41 +722,11 @@
       "id": "5641b1121c44"
     },
     {
-      "title": "IJCSIT 2027",
-      "description": "WikiCFP listing. N/A",
+      "title": "CRV 2027",
+      "description": "WikiCFP listing. Jun 14, 2027 - Jun 17, 2027",
       "venue": "",
-      "deadline": "International Journal of Computer Science and Information Technology - H-index 60",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192075&amp;copyownerid=33993",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "87442cdf8c64"
-    },
-    {
-      "title": "IJFCST 2026",
-      "description": "WikiCFP listing. N/A",
-      "venue": "",
-      "deadline": "International Journal in Foundations of Computer Science & Technology",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191584&amp;copyownerid=46167",
-      "topics": [
-        "general"
-      ],
-      "pubType": "journal",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "73bf150d56e0"
-    },
-    {
-      "title": "ICEIS 2027",
-      "description": "WikiCFP listing. Apr 20, 2027 - Apr 22, 2027",
-      "venue": "",
-      "deadline": "29th International Conference on Enterprise Information Systems",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201735&amp;copyownerid=193627",
+      "deadline": "The 24th Conference on Robots and Vision (CRV 2027)",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205133&amp;copyownerid=201772",
       "topics": [
         "general"
       ],
@@ -749,14 +734,14 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "4356f2b9af9b"
+      "id": "2d486c191b06"
     },
     {
-      "title": "Science & Religion Forum 2026",
-      "description": "WikiCFP listing. Sep 1, 2026 - Sep 30, 2026",
+      "title": "BIOEN 2027",
+      "description": "WikiCFP listing. Mar 30, 2027 - Mar 31, 2027",
       "venue": "",
-      "deadline": "Foundations in Science and Religion: Boundaries of Theory & Practice",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195158&amp;copyownerid=186400",
+      "deadline": "10th International Conference on Biomedical Engineering and Science",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203625&amp;copyownerid=33993",
       "topics": [
         "general"
       ],
@@ -764,7 +749,22 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "1069dd2e2dee"
+      "id": "3d3303917d64"
+    },
+    {
+      "title": "CCITT 2027",
+      "description": "WikiCFP listing. Mar 30, 2027 - Mar 31, 2027",
+      "venue": "",
+      "deadline": "6th International Conference on Computing and Information Technology Trends",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195488&amp;copyownerid=33993",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "6ac9d4f80d71"
     },
     {
       "title": "Cancer Science 2026",
@@ -780,6 +780,21 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "36b65474f9c7"
+    },
+    {
+      "title": "Science & Religion Forum 2026",
+      "description": "WikiCFP listing. Sep 1, 2026 - Sep 30, 2026",
+      "venue": "",
+      "deadline": "Foundations in Science and Religion: Boundaries of Theory & Practice",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195158&amp;copyownerid=186400",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "1069dd2e2dee"
     },
     {
       "title": "Poultry Science 2026",
@@ -812,11 +827,11 @@
       "id": "99aea99743fe"
     },
     {
-      "title": "FTC 2027",
-      "description": "WikiCFP listing. Oct 14, 2027 - Oct 15, 2027",
+      "title": "IJAC 2027",
+      "description": "WikiCFP listing. May 8, 2027 - May 8, 2027",
       "venue": "",
-      "deadline": "12th Future Technologies Conference (FTC) 2027",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205103&amp;copyownerid=44941",
+      "deadline": "11th INTERNATIONAL JUNIOR ACADEMIC COMPETITION",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204918&amp;copyownerid=197262",
       "topics": [
         "general"
       ],
@@ -824,7 +839,7 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "11b96ed86c00"
+      "id": "1fc097b8cb3d"
     },
     {
       "title": "call",
@@ -1755,6 +1770,96 @@
       "impactTier": "unknown",
       "impactQuartile": "Edited volume",
       "id": "41f7be0e9100"
+    },
+    {
+      "title": "Find a journal",
+      "description": "From Palgrave Studies in Animals and Literature.",
+      "venue": "Palgrave Studies in Animals and Literature",
+      "deadline": null,
+      "url": "https://link.springer.com/journals/",
+      "topics": [
+        "general"
+      ],
+      "pubType": "journal",
+      "source": "Palgrave Studies in Animals and Literature",
+      "impactTier": "unknown",
+      "impactQuartile": "Edited volume",
+      "id": "313ebb3e3d48"
+    },
+    {
+      "title": "Track your research",
+      "description": "From Palgrave Studies in Animals and Literature.",
+      "venue": "Palgrave Studies in Animals and Literature",
+      "deadline": null,
+      "url": "https://link.springernature.com/home/",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "Palgrave Studies in Animals and Literature",
+      "impactTier": "unknown",
+      "impactQuartile": "Edited volume",
+      "id": "feaf78931066"
+    },
+    {
+      "title": "Palgrave Philosophy Today",
+      "description": "From Palgrave Studies in Animals and Literature.",
+      "venue": "Palgrave Studies in Animals and Literature",
+      "deadline": null,
+      "url": "",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "Palgrave Studies in Animals and Literature",
+      "impactTier": "unknown",
+      "impactQuartile": "Edited volume",
+      "id": "e1156fa80181"
+    },
+    {
+      "title": "Philosophy of Action",
+      "description": "From Palgrave Studies in Animals and Literature.",
+      "venue": "Palgrave Studies in Animals and Literature",
+      "deadline": null,
+      "url": "",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "Palgrave Studies in Animals and Literature",
+      "impactTier": "unknown",
+      "impactQuartile": "Edited volume",
+      "id": "2a0879f6326c"
+    },
+    {
+      "title": "Philosophy of Education",
+      "description": "From Palgrave Studies in Animals and Literature.",
+      "venue": "Palgrave Studies in Animals and Literature",
+      "deadline": null,
+      "url": "",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "Palgrave Studies in Animals and Literature",
+      "impactTier": "unknown",
+      "impactQuartile": "Edited volume",
+      "id": "774690f45f5e"
+    },
+    {
+      "title": "Introduction to the Ethics of Emerging Technologies",
+      "description": "From Palgrave Studies in Animals and Literature.",
+      "venue": "Palgrave Studies in Animals and Literature",
+      "deadline": null,
+      "url": "",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "Palgrave Studies in Animals and Literature",
+      "impactTier": "unknown",
+      "impactQuartile": "Edited volume",
+      "id": "5a5ef1dbb504"
     }
   ]
 }
