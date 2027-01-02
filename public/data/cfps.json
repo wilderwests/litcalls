@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T15:34:07.534429+00:00",
-  "total": 78,
+  "last_updated": "2027-01-02T14:14:45.260886+00:00",
+  "total": 77,
   "topics": {
     "fantastic": "The Fantastic / Gothic / Speculative",
     "ecocriticism": "Ecocriticism / Environmental Humanities",
@@ -392,6 +392,21 @@
       "id": "5641b1121c44"
     },
     {
+      "title": "ICADIS 2027",
+      "description": "WikiCFP listing. May 17, 2027 - May 18, 2027",
+      "venue": "",
+      "deadline": "International Conference on AI, Data & Intelligent Systems",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191204&amp;copyownerid=200095",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "205b030cb84c"
+    },
+    {
       "title": "call",
       "description": "WikiCFP listing. When",
       "venue": "",
@@ -465,36 +480,6 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "b1bedc5bcc87"
-    },
-    {
-      "title": "Submit a new CFP",
-      "description": "Listed on the University of Pennsylvania CFP site.",
-      "venue": "Penn CFP",
-      "deadline": null,
-      "url": "https://call-for-papers.sas.upenn.edu/submit",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "Penn CFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "b57fbd8e3aa6"
-    },
-    {
-      "title": "http://call-for-papers.sas.upenn.edu/submit",
-      "description": "Listed on the University of Pennsylvania CFP site.",
-      "venue": "Penn CFP",
-      "deadline": null,
-      "url": "https://call-for-papers.sas.upenn.edu/submit",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "Penn CFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "235c8d27f8d9"
     },
     {
       "title": "Department of English",
